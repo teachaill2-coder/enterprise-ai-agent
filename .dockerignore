@@ -1,0 +1,35 @@
+# Python 虛擬環境
+.venv/
+.venv312/
+venv/
+
+# Python 暫存檔
+__pycache__/
+*.pyc
+*.pyo
+
+# API Key 與環境變數
+.env
+.env.*
+!.env.example
+
+# Git 版本控制
+.git/
+.gitignore
+
+# 本機向量資料庫
+chroma_db/
+chroma_db_v2/
+chroma_db_v3/
+
+# 測試暫存
+.pytest_cache/
+.coverage
+
+# 編輯器設定
+.vscode/
+.idea/
+
+# 作業系統暫存
+.DS_Store
+Thumbs.db

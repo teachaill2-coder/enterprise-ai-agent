@@ -1,0 +1,12 @@
+services:
+  ai-agent:
+    build: .
+    env_file:
+      - .env
+    stdin_open: true
+    tty: true
+    volumes:
+      - ./chroma_db:/app/chroma_db
+    command: >
+      sh -c "python build_database.py &&
+             python agent_loop.py"

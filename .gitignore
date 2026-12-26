@@ -135,7 +135,7 @@ venv/
 ENV/
 env.bak/
 venv.bak/
-
+.venv/
 # Spyder project settings
 .spyderproject
 .spyproject
@@ -179,3 +179,35 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+# Python 虛擬環境
+.venv/
+.venv312/
+venv/
+
+# Python 暫存檔
+__pycache__/
+*.pyc
+*.pyo
+
+# API Key 與環境變數
+.env
+.env.*
+!.env.example
+
+# ChromaDB 本機資料庫
+chroma_db/
+chroma_db_v2/
+chroma_db_v3/
+
+# 測試與建置暫存
+.pytest_cache/
+.coverage
+docker-build.log
+
+# 編輯器設定
+.vscode/
+.idea/
+
+# 作業系統暫存
+.DS_Store
+Thumbs.db

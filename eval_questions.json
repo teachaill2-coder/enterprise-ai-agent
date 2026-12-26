@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "question": "公司是否要求使用多因素驗證？",
+    "expected_keywords": ["MFA"],
+    "source": "it_security_policy.txt"
+  },
+  {
+    "id": 2,
+    "question": "公司密碼至少需要幾個字元？",
+    "expected_keywords": ["12"],
+    "source": "it_security_policy.txt"
+  },
+  {
+    "id": 3,
+    "question": "公司設備遺失後應該多久內通報？",
+    "expected_keywords": ["1", "小時"],
+    "source": "it_security_policy.txt"
+  },
+  {
+    "id": 4,
+    "question": "員工申請特別休假需要提前多久？",
+    "expected_keywords": ["三個工作天"],
+    "source": "leave_policy.txt"
+  },
+  {
+    "id": 5,
+    "question": "員工申請事假需要提前多久？",
+    "expected_keywords": ["一個工作天"],
+    "source": "leave_policy.txt"
+  },
+  {
+    "id": 6,
+    "question": "請假應該透過什麼方式提出？",
+    "expected_keywords": ["內部請假系統"],
+    "source": "leave_policy.txt"
+  },
+  {
+    "id": 7,
+    "question": "台北市出差住宿費每日補助上限是多少？",
+    "expected_keywords": ["3500"],
+    "source": "travel_expense_policy.txt"
+  },
+  {
+    "id": 8,
+    "question": "其他縣市出差住宿費每日補助上限是多少？",
+    "expected_keywords": ["2800"],
+    "source": "travel_expense_policy.txt"
+  },
+  {
+    "id": 9,
+    "question": "公司是否允許將內部文件上傳到未經核准的公開 AI 服務？",
+    "expected_keywords": ["不允許"],
+    "source": "it_security_policy.txt"
+  },
+  {
+    "id": 10,
+    "question": "公司出差住宿費超過補助上限時如何處理？",
+    "expected_keywords": ["自行負擔"],
+    "source": "travel_expense_policy.txt"
+  }
+]

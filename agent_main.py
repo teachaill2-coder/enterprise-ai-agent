@@ -154,16 +154,16 @@ def run_agent(question):
         # 工具二：列出文件
         elif tool_name == "list_company_documents":
 
-        print("正在透過 MCP Server 呼叫工具...")
+            print("正在透過 MCP Server 呼叫工具...")
 
-        files = asyncio.run(call_mcp_list_documents())
+            files = asyncio.run(call_mcp_list_documents())
 
-        print("\nMCP 回傳結果：")
+            print("\nMCP 回傳結果：")
 
-        for file in files:
-            print("-", file)
+            for file in files:
+                print("-", file)
 
-        return
+            return
 
 
         else:

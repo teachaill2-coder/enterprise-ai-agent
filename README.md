@@ -516,6 +516,16 @@ GitHub Actions 已完成成功執行測試。
 - [拒絕高風險操作](docs/evidence/s1_safety_no.png)
 - [模擬核准操作](docs/evidence/s1_safety_yes.png)
 
+### S2 RAG 評估證據
+
+- [RAG 10 題評估結果](docs/evidence/s2_rag_evaluation.png)
+
+### S3 自我改進證據
+
+- [V2 評估結果](docs/evidence/s3_v2_evaluation.png)
+- [V3 評估結果](docs/evidence/s3_v3_evaluation.png)
+- [完整評估與自我改進紀錄](docs/EVAL.md)
+
 ### S4 測試證據
 
 - [Docker Agent 測試](docs/evidence/s4_docker_agent.png)
